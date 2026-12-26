@@ -1,0 +1,17 @@
+{
+  "name": "CIVIL QA/QC PRO JARVIS",
+  "short_name": "QAQC JARVIS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#04101e",
+  "theme_color": "#061322",
+  "description": "Offline construction QA/QC assistant",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
